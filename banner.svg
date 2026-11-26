@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.6" stop-color="#101a24"/>
+      <stop offset="1" stop-color="#12261c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1f2a36" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)" opacity="0.45"/>
+
+  <!-- Etiqueta superior -->
+  <rect x="56" y="44" width="292" height="28" rx="14" fill="#12351f" stroke="#2ea043"/>
+  <circle cx="74" cy="58" r="4" fill="#3fb950"/>
+  <text x="88" y="63" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#3fb950" letter-spacing="1">ETSII · UNIVERSIDAD DE SEVILLA</text>
+
+  <!-- Nombre y subtítulo -->
+  <text x="56" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#f0f6fc">Adrián Muñoz Aradilla</text>
+  <text x="58" y="156" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Software Engineering · Full-Stack · Applied AI &amp; Machine Learning</text>
+
+  <!-- Chips -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="56" y="186" width="124" height="30" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="118" y="206" text-anchor="middle" fill="#3fb950">Spring Boot</text>
+    <rect x="190" y="186" width="124" height="30" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="252" y="206" text-anchor="middle" fill="#58a6ff">React / TS</text>
+    <rect x="324" y="186" width="124" height="30" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="386" y="206" text-anchor="middle" fill="#d29922">Python / IA</text>
+    <rect x="458" y="186" width="124" height="30" rx="8" fill="#161b22" stroke="#30363d"/>
+    <text x="520" y="206" text-anchor="middle" fill="#bc8cff">DevOps / CI-CD</text>
+  </g>
+
+  <!-- Ventana de código -->
+  <rect x="790" y="44" width="354" height="172" rx="12" fill="#0b0f14" stroke="#30363d"/>
+  <circle cx="812" cy="64" r="5" fill="#ff5f56"/>
+  <circle cx="830" cy="64" r="5" fill="#ffbd2e"/>
+  <circle cx="848" cy="64" r="5" fill="#27c93f"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="15">
+    <text x="812" y="100"><tspan fill="#ff7b72">const</tspan><tspan fill="#f0f6fc"> adrian = {</tspan></text>
+    <text x="832" y="124"><tspan fill="#79c0ff">role</tspan><tspan fill="#f0f6fc">: </tspan><tspan fill="#a5d6ff">"Software Eng."</tspan><tspan fill="#f0f6fc">,</tspan></text>
+    <text x="832" y="148"><tspan fill="#79c0ff">focus</tspan><tspan fill="#f0f6fc">: [</tspan><tspan fill="#a5d6ff">"web"</tspan><tspan fill="#f0f6fc">, </tspan><tspan fill="#a5d6ff">"AI"</tspan><tspan fill="#f0f6fc">],</tspan></text>
+    <text x="832" y="172"><tspan fill="#79c0ff">city</tspan><tspan fill="#f0f6fc">: </tspan><tspan fill="#a5d6ff">"Sevilla, ES"</tspan><tspan fill="#f0f6fc">,</tspan></text>
+    <text x="812" y="196" fill="#f0f6fc">};</text>
+  </g>
+</svg>
