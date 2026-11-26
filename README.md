@@ -13,20 +13,20 @@
 
 ---
 
-### 👋 Sobre mí
+### Sobre mí
 
 Estudiante de **Ingeniería Informática – Ingeniería del Software** en la **ETSII (Universidad de Sevilla)**, centrado en el desarrollo **full-stack** (web y móvil) y en la **inteligencia artificial aplicada**.
 
-- 🧱 **Desarrollo Full-Stack:** APIs REST con **Java (Spring Boot)**, **Node.js/Express + TypeScript** y **FastAPI**; interfaces con **React** y **React Native (Expo)**; persistencia con **PostgreSQL** y **Prisma**.
-- 🤖 **IA y Machine Learning:** modelos clásicos y profundos (**scikit-learn**, **PyTorch**, **TensorFlow/Keras**), procesado de señales (EEG, audio), aprendizaje por refuerzo (Q-Learning), planificación automática (STRIPS/PDDL) y recuperación de la información.
-- 🔬 **Rigor experimental:** validación sin fugas de datos (Leave-One-Seizure-Out, 5-fold CV), contraste estadístico con *bootstrap* y análisis de errores.
-- ⚙️ **DevOps y Calidad:** CI/CD con **GitHub Actions**, **Docker**, *Conventional Commits*, tests con **JUnit 5**, rendimiento con **Gatling** y cobertura con **JaCoCo**.
-- 🤝 **Dato extra:** participo en **Innosoft** (ETSII).
-- 🚀 **Ahora mismo:** buscando **prácticas en empresa** para el segundo cuatrimestre del curso 2026/27.
+-  **Desarrollo Full-Stack:** APIs REST con **Java (Spring Boot)**, **Node.js/Express + TypeScript** y **FastAPI**; interfaces con **React** y **React Native (Expo)**; persistencia con **PostgreSQL** y **Prisma**.
+-  **IA y Machine Learning:** modelos clásicos y profundos (**scikit-learn**, **PyTorch**, **TensorFlow/Keras**), procesado de señales (EEG, audio), aprendizaje por refuerzo (Q-Learning), planificación automática (STRIPS/PDDL) y recuperación de la información.
+-  **Rigor experimental:** validación sin fugas de datos (Leave-One-Seizure-Out, 5-fold CV), contraste estadístico con *bootstrap* y análisis de errores.
+-  **DevOps y Calidad:** CI/CD con **GitHub Actions**, **Docker**, *Conventional Commits*, tests con **JUnit 5**, rendimiento con **Gatling** y cobertura con **JaCoCo**.
+-  **Dato extra:** participo en **Innosoft** (ETSII).
+-  **Ahora mismo:** buscando **prácticas en empresa** para el segundo cuatrimestre del curso 2026/27.
 
 ---
 
-### 🛠️ Stack Tecnológico
+###  Stack Tecnológico
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,react,nodejs,express,fastapi,flask,postgres,prisma,pytorch,tensorflow,sklearn,docker,githubactions,git,linux,latex&perline=10" alt="Stack tecnológico"/>
@@ -44,7 +44,7 @@ Estudiante de **Ingeniería Informática – Ingeniería del Software** en la **
 
 ---
 
-### 📂 Proyectos Destacados
+###  Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
@@ -57,7 +57,7 @@ Estudiante de **Ingeniería Informática – Ingeniería del Software** en la **
 
 ---
 
-### 📊 Actividad y Estadísticas
+###  Actividad y Estadísticas
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=adriaradillam&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&ring_color=3fb950" alt="GitHub Stats"/>
